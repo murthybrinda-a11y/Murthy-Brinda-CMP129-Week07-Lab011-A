@@ -5,11 +5,11 @@
 
   "github.copilot.enable": {
     "*": false,
-    "java": false,
+    "java": true,
     "plaintext": false,
     "markdown": false,
     "scminput": false
   },
 
-  "github.copilot.nextEditSuggestions.enabled": false
+  "github.copilot.nextEditSuggestions.enabled": true
 }
